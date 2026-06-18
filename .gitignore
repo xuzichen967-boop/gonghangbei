@@ -1,0 +1,14 @@
+__pycache__/
+build/
+test-results/
+output/
+*.spec
+*.pyc
+
+# Keep only the final packaged demo and its ready-to-open output.
+dist/*
+!dist/
+!dist/GreenRisk-GNN-链路完整版.exe
+!dist/output/
+!dist/output/**
+dist/output/playwright/
