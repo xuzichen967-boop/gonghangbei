@@ -4,6 +4,10 @@ test-results/
 output/
 *.spec
 *.pyc
+.codex-review/
+.codex-runtime/
+**/.vercel/
+greenchain/wechat-devtools-*
 
 # Keep only the final packaged demo and its ready-to-open output.
 dist/*

@@ -1,0 +1,67 @@
+<view class="dashboard-page">
+  <view class="dashboard-heading">
+    <view>
+      <view class="heading-kicker">银行端管理</view>
+      <view class="heading-title">绿链风控中心</view>
+    </view>
+    <view class="heading-time">{{currentTime}}</view>
+  </view>
+
+  <view class="stat-summary">
+    <view class="stat-item"><text class="stat-value">{{pendingCount}}</text><text class="stat-label">待审批</text></view>
+    <view class="stat-item"><text class="stat-value risk">{{alertCount}}</text><text class="stat-label">风险预警</text></view>
+    <view class="stat-item"><text class="stat-value">{{frozenCount}}</text><text class="stat-label">冻结联盟</text></view>
+    <view class="stat-item"><text class="stat-value">{{allianceCount}}</text><text class="stat-label">联盟总数</text></view>
+  </view>
+
+  <view class="section alert-section" wx:if="{{recentAlerts.length > 0}}">
+    <view class="section-heading">
+      <view class="section-title">最新风险预警</view>
+      <view class="section-meta">{{recentAlerts.length}} 条</view>
+    </view>
+    <view class="alert-row" wx:for="{{recentAlerts}}" wx:key="id">
+      <view class="alert-level">{{item.sentiment}}</view>
+      <view class="alert-message">{{item.message}}</view>
+      <view class="alert-footer"><text>{{item.source}}</text><text>风险分 {{item.riskScore}}</text></view>
+    </view>
+  </view>
+
+  <view class="section">
+    <view class="section-heading">
+      <view class="section-title">待审批贷款</view>
+      <view class="section-meta">{{pendingCount}} 笔</view>
+    </view>
+    <view class="empty-tip" wx:if="{{pendingLoans.length === 0}}">当前无待审批申请</view>
+    <view class="loan-row" wx:for="{{pendingLoans}}" wx:key="id" bindtap="goReview" data-id="{{item.id}}">
+      <view>
+        <view class="loan-primary">{{item.amount}} 万元</view>
+        <view class="loan-purpose">{{item.purpose}}</view>
+        <view class="loan-meta">{{item.termDays}} 天 · {{item.createTime}}</view>
+      </view>
+      <image class="chevron-icon" src="/assets/icons/chevron-right.svg" mode="aspectFit" />
+    </view>
+  </view>
+
+  <view class="section">
+    <view class="section-heading"><view class="section-title">品牌信用共同体</view></view>
+    <view class="alliance-row" wx:for="{{alliances}}" wx:key="id">
+      <view><view class="alliance-name">{{item.name}}</view><view class="alliance-region">{{item.region}}</view></view>
+      <view class="alliance-status {{item.isFrozen ? 'frozen' : ''}}">
+        {{item.isFrozen ? '冻结至 '+item.frozenUntil : '状态正常'}}
+      </view>
+    </view>
+  </view>
+
+  <view class="section prediction-section">
+    <view class="section-heading"><view class="section-title">资金需求预测</view><view class="section-meta">LSTM</view></view>
+    <view class="prediction-desc">输入农户编号，获取采收季资金缺口预测参考。</view>
+    <view class="prediction-input-row">
+      <input type="number" placeholder="请输入农户ID" value="{{predictFarmerId}}" bindinput="onPredictIdInput" />
+      <button bindtap="doPredict" loading="{{predictLoading}}" disabled="{{predictLoading}}">开始预测</button>
+    </view>
+    <view class="prediction-result" wx:if="{{predictResult !== ''}}">
+      <text>预计资金缺口</text><text class="prediction-value">{{predictResult}} 万元</text>
+    </view>
+    <view class="prediction-error" wx:if="{{predictError}}">{{predictError}}</view>
+  </view>
+</view>

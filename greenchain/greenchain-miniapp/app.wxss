@@ -1,0 +1,60 @@
+/* 全局样式 */
+page {
+  background-color: #FFFFFF;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: #1F1F1F;
+  font-size: 28rpx;
+}
+
+.container {
+  padding: 32rpx 30rpx 48rpx;
+}
+
+.card {
+  background: #fff;
+  border-radius: 8rpx;
+  padding: 28rpx;
+  margin-bottom: 22rpx;
+  border: 2rpx solid #E5E5E5;
+}
+
+.card-title {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #1F1F1F;
+  margin-bottom: 20rpx;
+}
+
+.btn-primary {
+  background: #C7000B;
+  color: #fff;
+  border-radius: 8rpx;
+  font-size: 30rpx;
+  padding: 20rpx 0;
+  text-align: center;
+  border: none;
+}
+
+.btn-primary:active {
+  opacity: 0.85;
+}
+
+.btn-warning {
+  background: #C7000B;
+  color: #fff;
+  border-radius: 8rpx;
+  font-size: 28rpx;
+  padding: 16rpx 32rpx;
+  text-align: center;
+  border: none;
+}
+
+.btn-danger {
+  background: #A80712;
+  color: #fff;
+  border-radius: 8rpx;
+  font-size: 28rpx;
+  padding: 16rpx 32rpx;
+  text-align: center;
+  border: none;
+}

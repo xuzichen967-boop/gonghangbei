@@ -1,0 +1,54 @@
+<view class="alliance-page">
+  <view class="page-heading">
+    <view class="heading-kicker">品牌信用共同体</view>
+    <view class="heading-title">联盟管理</view>
+  </view>
+
+  <view class="loading" wx:if="{{loading}}">正在加载联盟信息</view>
+
+  <view class="alliance-summary" wx:if="{{alliance}}">
+    <view class="summary-head">
+      <view><view class="alliance-name">{{alliance.name}}</view><view class="alliance-region">{{alliance.region}}</view></view>
+      <view class="alliance-status {{alliance.isFrozen ? 'frozen' : ''}}">
+        {{alliance.isFrozen ? '冻结中' : '状态正常'}}
+      </view>
+    </view>
+    <view class="summary-definition">
+      <view><text>授信总额度</text><text>{{alliance.totalQuota}} 万元</text></view>
+      <view wx:if="{{alliance.isFrozen}}"><text>冻结期限</text><text>{{alliance.frozenUntil}}</text></view>
+    </view>
+  </view>
+
+  <view class="section">
+    <view class="section-heading"><view class="section-title">联盟成员</view><view class="section-meta">{{members.length}} 人</view></view>
+    <view class="member-row" wx:for="{{members}}" wx:key="id">
+      <view><view class="member-name">农户 {{item.farmerId}}</view><view class="member-time">加入时间 {{item.joinTime}}</view></view>
+      <view class="member-status {{item.isBlacklisted ? 'blacklisted' : ''}}">
+        {{item.isBlacklisted ? '黑名单' : (item.isCleanCertified ? '已认证' : '待认证')}}
+      </view>
+    </view>
+  </view>
+
+  <view class="section violation-section">
+    <view class="section-heading"><view class="section-title">违规事项上报</view></view>
+    <view class="section-desc">经核实后将触发联盟风险处置，请确保信息真实准确。</view>
+    <view class="violation-form">
+      <view class="form-row"><text>农户ID</text><input type="number" placeholder="请输入违规农户ID" value="{{violationFarmerId}}" bindinput="onVfIdInput" /></view>
+      <view class="form-row form-row-textarea"><text>违规描述</text><textarea maxlength="100" placeholder="请填写具体违规事实" value="{{violationDesc}}" bindinput="onVfDescInput" /></view>
+      <picker mode="selector" range="{{severityOptions}}" bindchange="onSeverityChange">
+        <view class="form-row"><text>严重程度</text><view class="picker-value {{severityLabel ? '' : 'placeholder'}}">{{severityLabel || '请选择'}}</view></view>
+      </picker>
+    </view>
+    <button class="report-action" bindtap="submitViolation" loading="{{submitting}}" disabled="{{submitting}}">
+      {{submitting ? '正在上报' : '确认上报并启动风险处置'}}
+    </button>
+  </view>
+
+  <view class="section" wx:if="{{recentAlerts.length > 0}}">
+    <view class="section-heading"><view class="section-title">近期风险预警</view></view>
+    <view class="risk-row" wx:for="{{recentAlerts}}" wx:key="id">
+      <view class="risk-message">{{item.message}}</view>
+      <view class="risk-meta"><text>{{item.source}}</text><text>风险分 {{item.riskScore}}</text></view>
+    </view>
+  </view>
+</view>

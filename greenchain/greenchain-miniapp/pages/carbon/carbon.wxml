@@ -1,0 +1,28 @@
+<view class="carbon-page" wx:if="{{account}}">
+  <view class="account-head">
+    <image class="hero-image" src="/assets/images/carbon-orchard-hero.jpg" mode="aspectFill" />
+    <view class="hero-shade"></view>
+    <view class="hero-content">
+      <view class="kicker">可用绿色碳积分</view>
+      <view class="points">{{account.points}}</view>
+      <view class="level">{{account.level}}</view>
+    </view>
+  </view>
+
+  <view class="impact-panel">
+    <view class="impact-item"><text>{{account.annualReduction}} 吨</text><text>年度减排</text></view>
+    <view class="impact-item"><text>{{account.interestOffset}} 元</text><text>可抵扣利息</text></view>
+  </view>
+
+  <button class="primary" loading="{{redeeming}}" disabled="{{account.points < 100}}" bindtap="redeem">使用100积分抵扣1元利息</button>
+
+  <view class="record-section">
+    <view class="section-head"><view class="section-title">积分明细</view><view class="section-meta">绿色行为可核验</view></view>
+    <view class="record-row" wx:for="{{account.records}}" wx:key="id">
+      <view><view class="record-title">{{item.title}}</view><view class="record-date">{{item.date}}</view></view>
+      <view class="record-points {{item.points < 0 ? 'used' : ''}}">{{item.points > 0 ? '+' : ''}}{{item.points}}</view>
+    </view>
+  </view>
+
+  <view class="note">数据更新至 2026-08-07 · 绿色行为由IoT、政府平台或第三方交叉核验</view>
+</view>

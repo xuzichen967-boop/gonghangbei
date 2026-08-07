@@ -1,0 +1,145 @@
+.login-page {
+  padding: 48rpx 42rpx 40rpx;
+  background: #FFFFFF;
+}
+
+.brand-lockup {
+  display: flex;
+  align-items: center;
+  height: 64rpx;
+}
+
+.bank-name {
+  font-size: 35rpx;
+  font-weight: 700;
+  letter-spacing: 2rpx;
+  color: #1F1F1F;
+}
+
+.brand-divider {
+  width: 2rpx;
+  height: 32rpx;
+  margin: 0 22rpx;
+  background: #777777;
+}
+
+.product-name {
+  font-size: 28rpx;
+  color: #333333;
+}
+
+.intro-block {
+  padding: 80rpx 0 48rpx;
+  border-bottom: 4rpx solid #C7000B;
+}
+
+.intro-kicker {
+  color: #C7000B;
+  font-size: 24rpx;
+}
+
+.intro-title {
+  margin-top: 18rpx;
+  font-size: 52rpx;
+  font-weight: 600;
+  color: #1F1F1F;
+}
+
+.intro-desc {
+  margin-top: 18rpx;
+  max-width: 620rpx;
+  color: #777777;
+  font-size: 26rpx;
+  line-height: 1.65;
+}
+
+.login-form {
+  padding-top: 20rpx;
+}
+
+.login-field {
+  padding: 28rpx 0 18rpx;
+  border-bottom: 2rpx solid #E2E2E2;
+}
+
+.login-label {
+  display: block;
+  margin-bottom: 12rpx;
+  font-size: 26rpx;
+  font-weight: 600;
+  color: #333333;
+}
+
+.login-field input {
+  height: 64rpx;
+  font-size: 30rpx;
+  color: #1F1F1F;
+}
+
+.login-action {
+  height: 88rpx;
+  line-height: 88rpx;
+  margin-top: 40rpx;
+  border-radius: 8rpx;
+  color: #FFFFFF;
+  background: #C7000B;
+  font-size: 31rpx;
+}
+
+.demo-section {
+  margin-top: 52rpx;
+  border-top: 2rpx solid #E5E5E5;
+}
+
+.demo-title {
+  padding: 28rpx 0 18rpx;
+  font-size: 25rpx;
+  color: #777777;
+}
+
+.demo-account {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 88rpx;
+  border-bottom: 2rpx solid #EEEEEE;
+}
+
+.account-role {
+  display: inline-block;
+  width: 150rpx;
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #1F1F1F;
+}
+
+.account-id {
+  font-size: 26rpx;
+  color: #777777;
+}
+
+.chevron-icon {
+  width: 30rpx;
+  height: 30rpx;
+}
+
+.demo-password {
+  margin-top: 18rpx;
+  color: #999999;
+  font-size: 23rpx;
+}
+
+.security-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10rpx;
+  margin-top: 48rpx;
+  color: #999999;
+  font-size: 22rpx;
+}
+
+.security-note image {
+  width: 26rpx;
+  height: 26rpx;
+}

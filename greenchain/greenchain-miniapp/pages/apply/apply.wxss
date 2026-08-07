@@ -1,0 +1,314 @@
+.apply-page {
+  padding-bottom: 48rpx;
+  background: #FFFFFF;
+}
+
+.stepper {
+  display: flex;
+  align-items: flex-start;
+  padding: 32rpx 76rpx 28rpx;
+  border-bottom: 2rpx solid #E5E5E5;
+}
+
+.step {
+  width: 128rpx;
+  text-align: center;
+  color: #999999;
+  font-size: 26rpx;
+}
+
+.step-index {
+  width: 48rpx;
+  height: 48rpx;
+  line-height: 48rpx;
+  border: 2rpx solid #C8C8C8;
+  border-radius: 50%;
+  margin: 0 auto 12rpx;
+  font-size: 28rpx;
+}
+
+.step.active {
+  color: #C7000B;
+}
+
+.step.active .step-index {
+  color: #FFFFFF;
+  background: #C7000B;
+  border-color: #C7000B;
+}
+
+.step.completed {
+  color: #6E6E6E;
+}
+
+.step.completed .step-index {
+  color: #C7000B;
+  background: #FFFFFF;
+  border-color: #C7000B;
+}
+
+.step-line {
+  position: relative;
+  flex: 1;
+  height: 4rpx;
+  margin-top: 23rpx;
+  background: #D8D8D8;
+}
+
+.step-line-active {
+  width: 100%;
+  height: 100%;
+  background: #C7000B;
+}
+
+.product-block {
+  padding: 44rpx 36rpx 32rpx;
+}
+
+.product-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.product-title {
+  font-size: 42rpx;
+  line-height: 1.35;
+  font-weight: 600;
+  color: #1F1F1F;
+}
+
+.product-desc {
+  margin-top: 14rpx;
+  max-width: 600rpx;
+  font-size: 25rpx;
+  line-height: 1.55;
+  color: #777777;
+}
+
+.chevron-icon {
+  width: 34rpx;
+  height: 34rpx;
+  margin-top: 10rpx;
+}
+
+.chevron-icon.small {
+  width: 30rpx;
+  height: 30rpx;
+  margin: 0;
+}
+
+.product-metrics {
+  display: flex;
+  margin-top: 36rpx;
+  padding: 28rpx 0;
+  border-bottom: 2rpx solid #E5E5E5;
+}
+
+.metric {
+  flex: 1;
+  text-align: center;
+  border-right: 2rpx solid #E5E5E5;
+}
+
+.metric:last-child {
+  border-right: none;
+}
+
+.metric-label,
+.metric-value {
+  display: block;
+}
+
+.metric-label {
+  font-size: 24rpx;
+  color: #666666;
+}
+
+.metric-value {
+  margin-top: 10rpx;
+  color: #C7000B;
+  font-size: 36rpx;
+  font-weight: 600;
+}
+
+.qualification {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+  margin-top: 24rpx;
+  color: #2F6B4F;
+  font-size: 26rpx;
+}
+
+.qualification-warning {
+  color: #A80712;
+}
+
+.status-icon {
+  width: 30rpx;
+  height: 30rpx;
+  flex-shrink: 0;
+}
+
+.application-form {
+  margin: 0 24rpx;
+}
+
+.form-panel {
+  padding: 0 24rpx 28rpx;
+  border: 2rpx solid #E5E5E5;
+  border-radius: 10rpx;
+  background: #FCFCFC;
+}
+
+.form-row {
+  display: flex;
+  min-height: 176rpx;
+  padding: 26rpx 8rpx;
+  border-bottom: 2rpx solid #E5E5E5;
+}
+
+.form-row-amount {
+  min-height: 216rpx;
+}
+
+.form-row-purpose {
+  min-height: 212rpx;
+}
+
+.form-label {
+  width: 180rpx;
+  padding-top: 8rpx;
+  flex-shrink: 0;
+  color: #1F1F1F;
+  font-size: 29rpx;
+  font-weight: 600;
+}
+
+.form-control {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+}
+
+.form-control input {
+  height: 66rpx;
+  padding: 0 70rpx 0 16rpx;
+  border: 2rpx solid #E1E1E1;
+  border-radius: 6rpx;
+  background: #FFFFFF;
+  font-size: 28rpx;
+}
+
+.form-control textarea {
+  width: 100%;
+  height: 68rpx;
+  padding: 8rpx 16rpx;
+  background: transparent;
+  font-size: 28rpx;
+}
+
+.form-unit {
+  position: absolute;
+  top: 16rpx;
+  right: 18rpx;
+  font-size: 27rpx;
+  color: #1F1F1F;
+}
+
+.form-help {
+  display: block;
+  margin: 14rpx 0 0 16rpx;
+  font-size: 23rpx;
+  color: #999999;
+}
+
+.form-control-inline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 56rpx;
+  padding-left: 16rpx;
+}
+
+.form-value {
+  font-size: 28rpx;
+  color: #1F1F1F;
+}
+
+.placeholder {
+  color: #999999;
+}
+
+.primary-action,
+.voice-action {
+  height: 88rpx;
+  line-height: 88rpx;
+  border-radius: 8rpx;
+  font-size: 31rpx;
+}
+
+.primary-action {
+  margin-top: 68rpx;
+  color: #FFFFFF;
+  background: #C7000B;
+}
+
+.primary-action[disabled] {
+  color: #FFFFFF;
+  background: #BFBFBF;
+}
+
+.voice-action {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14rpx;
+  margin-top: 18rpx;
+  color: #C7000B;
+  background: #FFFFFF;
+  border: 2rpx solid #C7000B;
+}
+
+.voice-action.recording {
+  color: #FFFFFF;
+  background: #A80712;
+}
+
+.voice-icon {
+  width: 34rpx;
+  height: 34rpx;
+}
+
+.voice-result {
+  margin-top: 22rpx;
+  padding: 20rpx;
+  border-left: 4rpx solid #C7000B;
+  background: #FFFFFF;
+}
+
+.voice-result-title {
+  font-size: 24rpx;
+  color: #666666;
+}
+
+.voice-result-text {
+  margin-top: 8rpx;
+  font-size: 27rpx;
+  line-height: 1.55;
+  color: #1F1F1F;
+}
+
+.voice-result-meta {
+  margin-top: 8rpx;
+  font-size: 23rpx;
+  color: #C7000B;
+}
+
+.application-date {
+  margin-top: 80rpx;
+  text-align: center;
+  font-size: 23rpx;
+  color: #999999;
+}

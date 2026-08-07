@@ -1,0 +1,45 @@
+<view class="home-page">
+  <view class="hero">
+    <view class="hero-kicker">工商银行 · 绿色金融服务</view>
+    <view class="hero-title">绿链融通</view>
+    <view class="hero-desc">面向地理标志生鲜水果产业的绿色供应链金融服务平台</view>
+  </view>
+
+  <view class="editorial-banner">
+    <image src="/assets/images/home-cold-chain-banner.jpg" mode="aspectFill" />
+    <view class="banner-caption"><text>产地直连冷链</text><text>从采收到运输，全链路绿色可核验</text></view>
+  </view>
+
+  <view class="status-strip" wx:if="{{alliance}}">
+    <view>
+      <view class="status-label">品牌信用共同体</view>
+      <view class="status-name">{{alliance.name}}</view>
+    </view>
+    <view class="status-value {{alliance.isFrozen ? 'warning' : ''}}">{{alliance.isFrozen ? '冻结中' : '状态正常'}}</view>
+  </view>
+
+  <view class="summary-row">
+    <view class="summary-item" bindtap="openLoans"><text>{{loanCount}}</text><text>融资记录</text></view>
+    <view class="summary-item"><text>{{policyCount}}</text><text>有效保障</text></view>
+    <view class="summary-item"><text>{{carbon ? carbon.points : '—'}}</text><text>可用积分</text></view>
+  </view>
+
+  <view class="section-heading">
+    <view class="section-kicker">产品矩阵</view>
+    <view class="section-title">选择金融服务</view>
+  </view>
+
+  <view class="product-list">
+    <view class="product-row" wx:for="{{products}}" wx:key="code" bindtap="openProduct" data-route="{{item.route}}">
+      <view class="product-code">{{item.code}}</view>
+      <view class="product-copy">
+        <view class="product-name">{{item.name}}</view>
+        <view class="product-desc">{{item.desc}}</view>
+        <view class="product-meta">{{item.meta}}</view>
+      </view>
+      <image class="chevron" src="/assets/icons/chevron-right.svg" mode="aspectFit" />
+    </view>
+  </view>
+
+  <view class="security-note">数据仅用于比赛演示 · 正式业务以工商银行审核结果为准</view>
+</view>

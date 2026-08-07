@@ -1,0 +1,104 @@
+<view class="apply-page">
+  <view class="stepper" aria-label="申请进度">
+    <view class="step completed">
+      <view class="step-index">1</view>
+      <text>选择产品</text>
+    </view>
+    <view class="step-line"><view class="step-line-active"></view></view>
+    <view class="step active">
+      <view class="step-index">2</view>
+      <text>填写申请</text>
+    </view>
+  </view>
+
+  <view class="product-block">
+    <view class="product-heading" bindtap="backToProducts">
+      <view>
+        <view class="product-title">绿色冷链专项贷</view>
+        <view class="product-desc">支持果蔬冷链仓储、运输及设备升级等绿色项目融资</view>
+      </view>
+      <image class="chevron-icon" src="/assets/icons/chevron-right.svg" mode="aspectFit" />
+    </view>
+
+    <view class="product-metrics">
+      <view class="metric">
+        <text class="metric-label">最高额度</text>
+        <text class="metric-value">20万元</text>
+      </view>
+      <view class="metric">
+        <text class="metric-label">借款期限</text>
+        <text class="metric-value">3–5年</text>
+      </view>
+      <view class="metric">
+        <text class="metric-label">利率支持</text>
+        <text class="metric-value">贴息支持</text>
+      </view>
+    </view>
+
+    <view class="qualification {{allianceFrozen && !canBypass ? 'qualification-warning' : ''}}" wx:if="{{allianceChecked && !allianceError}}">
+      <image class="status-icon" src="/assets/icons/circle-check.svg" mode="aspectFit" />
+      <text wx:if="{{!allianceFrozen}}">绿色项目已核验</text>
+      <text wx:elif="{{canBypass}}">联盟处于冻结期，您具备绿色通道资格</text>
+      <text wx:else>联盟处于冻结期，暂不可提交申请</text>
+    </view>
+    <view class="qualification qualification-warning" wx:if="{{allianceError}}" bindtap="checkAlliance">
+      <text>{{allianceError}}，点击重试</text>
+    </view>
+  </view>
+
+  <form class="application-form" bindsubmit="submitForm">
+    <view class="form-panel">
+      <view class="form-row form-row-amount">
+        <text class="form-label">申请金额</text>
+        <view class="form-control">
+          <input type="digit" name="amount" placeholder="请输入金额" value="{{formData.amount}}" bindinput="onAmountInput" />
+          <text class="form-unit">万元</text>
+          <text class="form-help">金额范围：1–20万元</text>
+        </view>
+      </view>
+
+      <picker mode="selector" range="{{termOptions}}" range-key="label" bindchange="onTermChange">
+        <view class="form-row selectable-row">
+          <text class="form-label">借款期限</text>
+          <view class="form-control">
+            <view class="form-control-inline">
+              <text class="form-value {{formData.termLabel ? '' : 'placeholder'}}">{{formData.termLabel || '请选择期限'}}</text>
+              <image class="chevron-icon small" src="/assets/icons/chevron-right.svg" mode="aspectFit" />
+            </view>
+            <text class="form-help">可选范围：3年 / 4年 / 5年</text>
+          </view>
+        </view>
+      </picker>
+
+      <view class="form-row form-row-purpose">
+        <text class="form-label">贷款用途</text>
+        <view class="form-control">
+          <textarea name="purpose" maxlength="100" placeholder="如：冷链设备采购、冷库建设" value="{{formData.purpose}}" bindinput="onPurposeInput" />
+          <text class="form-help">请如实填写贷款具体用途</text>
+        </view>
+      </view>
+    </view>
+
+    <button class="primary-action" formType="submit"
+            loading="{{submitting}}"
+            disabled="{{submitting || !allianceChecked || allianceError || (allianceFrozen && !canBypass)}}">
+      {{submitting ? '正在提交' : '下一步，确认资料'}}
+    </button>
+
+    <button class="voice-action {{isRecording ? 'recording' : ''}}"
+            bindtouchstart="startVoice" bindtouchend="stopVoice">
+      <image class="voice-icon" src="/assets/icons/microphone.svg" mode="aspectFit" />
+      <text>{{isRecording ? '松开结束录音' : '语音辅助填写'}}</text>
+    </button>
+
+    <view class="voice-result" wx:if="{{voiceResult}}">
+      <view class="voice-result-title">语音识别结果</view>
+      <view class="voice-result-text">{{voiceResult}}</view>
+      <view class="voice-result-meta" wx:if="{{parsedAmount || parsedTerm}}">
+        已提取：{{parsedAmount ? '金额 '+parsedAmount+' 万元 ' : ''}}{{parsedTerm ? '期限 '+parsedTerm : ''}}
+      </view>
+    </view>
+  </form>
+
+  <view class="application-date">申请日期：{{currentDate}}</view>
+</view>

@@ -1,0 +1,35 @@
+{
+  "pages": [
+    "pages/login/login",
+    "pages/home/home",
+    "pages/apply/apply",
+    "pages/quickloan/quickloan",
+    "pages/insurance/insurance",
+    "pages/carbon/carbon",
+    "pages/list/list",
+    "pages/bank/dashboard",
+    "pages/bank/review",
+    "pages/alliance/members"
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#C7000B",
+    "navigationBarTitleText": "绿链融通",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#FFFFFF",
+    "backgroundTextStyle": "dark"
+  },
+  "tabBar": {
+    "color": "#999",
+    "selectedColor": "#C7000B",
+    "list": [
+      {
+        "pagePath": "pages/home/home",
+        "text": "产品服务"
+      },
+      {
+        "pagePath": "pages/list/list",
+        "text": "我的贷款"
+      }
+    ]
+  }
+}

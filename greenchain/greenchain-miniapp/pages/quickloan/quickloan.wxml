@@ -1,0 +1,26 @@
+<view class="service-page">
+  <view class="service-head">
+    <view class="service-kicker">采收季流动资金支持</view>
+    <view class="service-title">上市季极速周转贷</view>
+    <view class="service-desc">针对采摘人工、包装物料和冷链运费的短期资金需求</view>
+    <view class="metric-row">
+      <view><text>最高额度</text><text>10万元</text></view>
+      <view><text>审批速度</text><text>T+0</text></view>
+      <view><text>计息方式</text><text>按日计息</text></view>
+    </view>
+  </view>
+
+  <view class="prediction" wx:if="{{predictedGap !== ''}}">
+    <text>绿链智脑预测资金缺口</text><text>{{predictedGap}} 万元</text>
+  </view>
+
+  <view class="form-panel">
+    <view class="form-row"><text class="label">借款金额</text><view class="control amount"><input type="digit" placeholder="请输入金额" value="{{amount}}" bindinput="onAmountInput" /><text>万元</text></view></view>
+    <picker mode="selector" range="{{terms}}" range-key="label" bindchange="onTermChange">
+      <view class="form-row"><text class="label">借款期限</text><view class="control select"><text class="{{termLabel ? '' : 'placeholder'}}">{{termLabel || '请选择7 / 14 / 30天'}}</text><image src="/assets/icons/chevron-right.svg" mode="aspectFit" /></view></view>
+    </picker>
+    <view class="form-row purpose"><text class="label">资金用途</text><textarea value="{{purpose}}" bindinput="onPurposeInput" maxlength="80" /></view>
+  </view>
+  <button class="primary" loading="{{submitting}}" bindtap="submit">{{submitting ? '正在申请' : '立即申请并自动审批'}}</button>
+  <view class="note">授信有效期为采收季前1个月至结束后半个月，实际结果以银行审核为准</view>
+</view>
