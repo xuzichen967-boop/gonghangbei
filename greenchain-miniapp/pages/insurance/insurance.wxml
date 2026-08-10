@@ -1,0 +1,40 @@
+<view class="insurance-page">
+  <view class="page-head">
+    <view class="kicker">IoT数据驱动保障</view>
+    <view class="title">冷链品质险</view>
+    <view class="desc">以温湿度传感器记录为理赔依据，覆盖运输和仓储环节的品质损失</view>
+  </view>
+
+  <view class="evidence-banner">
+    <image src="/assets/images/insurance-iot-banner.jpg" mode="aspectFill" />
+    <view><text>IoT全程监测</text><text>温湿度曲线作为自动定损依据</text></view>
+  </view>
+
+  <view class="scene-list">
+    <view class="scene-row {{sceneIndex === index ? 'selected' : ''}}" wx:for="{{scenes}}" wx:key="value" bindtap="onSceneChange" data-index="{{index}}">
+      <radio class="radio" checked="{{sceneIndex === index}}" color="#C7000B" />
+      <view><view class="scene-name">{{item.label}}</view><view class="scene-desc">{{item.desc}}</view></view>
+    </view>
+  </view>
+
+  <view class="form-panel">
+    <view class="form-row"><text>保障货值</text><view class="value-input"><input type="digit" value="{{cargoValue}}" placeholder="请输入货值" bindinput="onValueInput" /><text>万元</text></view></view>
+    <button class="outline" bindtap="calculate">保费试算</button>
+  </view>
+
+  <view class="quote" wx:if="{{quote}}">
+    <view><text>补贴后预计保费</text><text>{{quote.premium}} 元</text></view>
+    <view><text>赔付比例</text><text>{{quote.compensationRate * 100}}%</text></view>
+    <view><text>数据依据</text><text>IoT温度曲线</text></view>
+  </view>
+
+  <button class="primary" loading="{{submitting}}" bindtap="submit">确认方案并投保</button>
+
+  <view class="policy-section" wx:if="{{policies.length}}">
+    <view class="section-title">我的保障</view>
+    <view class="policy-row" wx:for="{{policies}}" wx:key="id">
+      <view><view class="policy-name">{{item.sceneLabel}}</view><view class="policy-id">保单 GCINS-{{item.id}} · 货值{{item.cargoValue}}万元</view></view>
+      <view class="protected">保障中</view>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>绿链融通申请页预览</title>
+  <style>
+    *{box-sizing:border-box}html,body{margin:0;background:#fff;color:#1f1f1f;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}button,input,select,textarea{font:inherit}.app{width:426px;min-height:922px;background:#fff}.brand{height:50px;padding:0 18px;display:flex;align-items:center;background:#c7000b;color:#fff;font-size:18px;font-weight:650}.brand i{width:1px;height:22px;margin:0 13px;background:rgba(255,255,255,.75)}.brand span:last-child{font-size:16px;font-weight:500}.steps{height:88px;padding:13px 78px 10px;display:flex;align-items:flex-start;border-bottom:1px solid #e5e5e5}.step{width:68px;text-align:center;color:#999;font-size:13px}.circle{width:25px;height:25px;line-height:23px;margin:0 auto 6px;border:1px solid #c8c8c8;border-radius:50%;font-size:14px}.step.active{color:#c7000b}.active .circle{color:#fff;background:#c7000b;border-color:#c7000b}.line{position:relative;flex:1;height:2px;margin-top:12px;background:#d8d8d8}.line:before{content:"";display:block;width:52%;height:100%;background:#c7000b}.product{padding:22px 19px 16px}.product-head{display:flex;align-items:flex-start;justify-content:space-between}.product-title{font-size:22px;line-height:1.35;font-weight:600}.product-desc{max-width:330px;margin-top:7px;color:#777;font-size:12.5px;line-height:1.5}.chevron{width:17px;height:17px;margin-top:5px}.metrics{display:flex;margin-top:18px;padding:14px 0;border-bottom:1px solid #e5e5e5}.metric{flex:1;text-align:center;border-right:1px solid #e5e5e5}.metric:last-child{border:0}.metric label,.metric strong{display:block}.metric label{color:#666;font-size:12px}.metric strong{margin-top:5px;color:#c7000b;font-size:18px}.verified{display:flex;align-items:center;gap:7px;margin-top:12px;color:#2f6b4f;font-size:13px}.verified img{width:16px;height:16px}.form-box{margin:0 12px}.form-panel{padding:0 12px 14px;border:1px solid #e5e5e5;border-radius:5px;background:#fcfcfc}.form-row{display:flex;min-height:89px;padding:13px 4px;border-bottom:1px solid #e5e5e5}.form-row.amount{min-height:108px}.form-row.purpose{min-height:106px}.form-label{width:92px;padding-top:4px;flex-shrink:0;font-size:14.5px;font-weight:600}.control{position:relative;flex:1}.input-wrap{position:relative}.control input{width:100%;height:34px;padding:0 48px 0 8px;border:1px solid #e1e1e1;border-radius:3px;background:#fff;font-size:14px;outline-color:#c7000b}.unit{position:absolute;top:7px;right:9px;font-size:13.5px}.help{display:block;margin:7px 0 0 8px;color:#999;font-size:11.5px}.select-wrap{display:flex;align-items:center;justify-content:space-between;height:34px;padding-left:8px;color:#999;font-size:14px}.select-wrap img{width:15px;height:15px}.control textarea{width:100%;height:38px;padding:5px 8px;border:0;background:transparent;resize:none;font-size:14px;outline-color:#c7000b}.actions{margin:34px 0 0}.primary,.voice{width:100%;height:44px;border-radius:4px;font-size:15.5px;font-weight:600}.primary{border:0;color:#fff;background:#c7000b}.voice{margin-top:9px;display:flex;align-items:center;justify-content:center;gap:8px;border:1px solid #c7000b;color:#c7000b;background:#fff}.voice img{width:18px;height:18px}.date{margin-top:40px;text-align:center;color:#999;font-size:11.5px}
+  </style>
+</head>
+<body>
+  <main class="app" data-testid="device-screen">
+    <header class="brand"><span>中国工商银行</span><i></i><span>绿链融通</span></header>
+    <section class="steps"><div class="step active"><div class="circle">1</div><span>选择产品</span></div><div class="line"></div><div class="step"><div class="circle">2</div><span>填写申请</span></div></section>
+    <section class="product">
+      <div class="product-head"><div><div class="product-title">绿色冷链专项贷</div><div class="product-desc">支持果蔬冷链仓储、运输及设备升级等绿色项目融资</div></div><img class="chevron" src="../assets/icons/chevron-right.svg" alt=""></div>
+      <div class="metrics"><div class="metric"><label>最高额度</label><strong>20万元</strong></div><div class="metric"><label>借款期限</label><strong>3–5年</strong></div><div class="metric"><label>利率支持</label><strong>贴息支持</strong></div></div>
+      <div class="verified"><img src="../assets/icons/circle-check.svg" alt=""><span>绿色项目已核验</span></div>
+    </section>
+    <form class="form-box" id="loan-form">
+      <div class="form-panel">
+        <div class="form-row amount"><label class="form-label" for="amount">申请金额</label><div class="control"><div class="input-wrap"><input id="amount" inputmode="decimal" placeholder="请输入金额"><span class="unit">万元</span></div><small class="help">金额范围：1–20万元</small></div></div>
+        <div class="form-row"><label class="form-label" for="term">借款期限</label><div class="control"><select id="term" aria-label="借款期限" style="position:absolute;opacity:0;width:100%;height:34px"><option value="">请选择期限</option><option>36个月</option><option>48个月</option><option>60个月</option></select><div class="select-wrap"><span id="term-display">请选择期限</span><img src="../assets/icons/chevron-right.svg" alt=""></div><small class="help">可选范围：3年 / 4年 / 5年</small></div></div>
+        <div class="form-row purpose"><label class="form-label" for="purpose">贷款用途</label><div class="control"><textarea id="purpose" placeholder="如：冷链设备采购、冷库建设"></textarea><small class="help">请如实填写贷款具体用途</small></div></div>
+      </div>
+      <div class="actions"><button class="primary" type="submit">下一步，确认资料</button><button class="voice" type="button" id="voice"><img src="../assets/icons/microphone.svg" alt=""><span>语音辅助填写</span></button></div>
+    </form>
+    <div class="date">申请日期：2026-08-06</div>
+  </main>
+  <script>
+    const term=document.querySelector('#term');const display=document.querySelector('#term-display');term.addEventListener('change',()=>{display.textContent=term.value||'请选择期限';display.style.color=term.value?'#1f1f1f':'#999'});document.querySelector('#voice').addEventListener('click',e=>{e.currentTarget.querySelector('span').textContent='正在录音，点击结束'});document.querySelector('#loan-form').addEventListener('submit',e=>{e.preventDefault();const amount=document.querySelector('#amount').value||'10';const purpose=document.querySelector('#purpose').value||'冷链设备采购';alert('确认申请资料\n申请金额：'+amount+'万元\n借款期限：'+(term.value||'36个月')+'\n贷款用途：'+purpose)})
+  </script>
+</body>
+</html>

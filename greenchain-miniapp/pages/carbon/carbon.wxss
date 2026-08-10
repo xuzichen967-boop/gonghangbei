@@ -1,0 +1,26 @@
+.carbon-page { padding-bottom: 56rpx; background: #FFFFFF; }
+.account-head { position: relative; height: 430rpx; overflow: hidden; color: #FFFFFF; background: #252525; }
+.hero-image { width: 100%; height: 100%; }
+.hero-shade { position: absolute; top: 0; right: 0; bottom: 0; left: 0; background: rgba(10, 16, 12, .40); }
+.hero-content { position: absolute; left: 36rpx; top: 70rpx; }
+.kicker { font-size: 25rpx; }
+.points { margin-top: 20rpx; font-size: 86rpx; line-height: 1; font-weight: 600; letter-spacing: 1rpx; }
+.level { display: inline-block; margin-top: 30rpx; padding: 9rpx 16rpx; border: 2rpx solid rgba(255, 255, 255, .72); border-radius: 6rpx; font-size: 23rpx; }
+.impact-panel { position: relative; display: flex; margin: -34rpx 24rpx 0; padding: 34rpx 0 28rpx; border: 2rpx solid #E5E5E5; border-radius: 10rpx; background: #FFFFFF; }
+.impact-item { flex: 1; text-align: center; border-right: 2rpx solid #E5E5E5; }
+.impact-item:last-child { border-right: none; }
+.impact-item text { display: block; }
+.impact-item text:first-child { color: #C7000B; font-size: 36rpx; font-weight: 600; }
+.impact-item text:last-child { margin-top: 8rpx; color: #777777; font-size: 22rpx; }
+.primary { height: 88rpx; line-height: 88rpx; margin: 26rpx 24rpx 0; color: #FFFFFF; background: #C7000B; border-radius: 8rpx; font-size: 29rpx; }
+.primary[disabled] { background: #BFBFBF; }
+.record-section { margin: 46rpx 32rpx 0; }
+.section-head { display: flex; align-items: flex-end; justify-content: space-between; padding-bottom: 16rpx; border-bottom: 2rpx solid #C7000B; }
+.section-title { color: #1F1F1F; font-size: 32rpx; font-weight: 600; }
+.section-meta { color: #999999; font-size: 21rpx; }
+.record-row { display: flex; align-items: center; justify-content: space-between; padding: 24rpx 0; border-bottom: 2rpx solid #E5E5E5; }
+.record-title { color: #333333; font-size: 25rpx; }
+.record-date { margin-top: 6rpx; color: #999999; font-size: 21rpx; }
+.record-points { color: #2F6B4F; font-size: 25rpx; font-weight: 600; }
+.record-points.used { color: #C7000B; }
+.note { margin: 42rpx 36rpx 0; text-align: center; color: #999999; font-size: 21rpx; line-height: 1.55; }

@@ -1,0 +1,39 @@
+<view class="loan-page">
+  <view class="page-heading">
+    <view class="heading-kicker">融资服务</view>
+    <view class="heading-row">
+      <view class="heading-title">我的贷款</view>
+      <view class="heading-count" wx:if="{{loans.length > 0}}">共 {{loans.length}} 笔</view>
+    </view>
+  </view>
+
+  <view class="loading" wx:if="{{loading}}">正在加载贷款记录</view>
+
+  <view class="empty-state" wx:if="{{!loading && loans.length === 0}}">
+    <view class="empty-title">暂无贷款申请</view>
+    <view class="empty-desc">提交申请后，可在此查看审批与放款状态</view>
+    <button class="empty-action" bindtap="goApply">申请贷款</button>
+  </view>
+
+  <view class="loan-list" wx:if="{{loans.length > 0}}">
+    <view class="loan-row" wx:for="{{loans}}" wx:key="id">
+      <view class="loan-row-head">
+        <view>
+          <view class="loan-product">{{item.productName || '绿色冷链专项贷'}}</view>
+          <view class="loan-amount">{{item.amount}} 万元</view>
+          <view class="loan-id">申请编号 GC-{{item.id}}</view>
+        </view>
+        <view class="loan-status status-{{item.status}}">{{statusMap[item.status]}}</view>
+      </view>
+
+      <view class="loan-definition">
+        <view class="definition-row"><text>借款期限</text><text>{{item.termDays}} 天</text></view>
+        <view class="definition-row"><text>贷款用途</text><text>{{item.purpose}}</text></view>
+        <view class="definition-row"><text>申请时间</text><text>{{item.createTime}}</text></view>
+        <view class="definition-row rejected" wx:if="{{item.rejectReason}}">
+          <text>拒绝原因</text><text>{{item.rejectReason}}</text>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

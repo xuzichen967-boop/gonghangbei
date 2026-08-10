@@ -1,0 +1,27 @@
+.service-page { padding-bottom: 54rpx; background: #FFFFFF; }
+.service-head { padding: 44rpx 36rpx 34rpx; border-bottom: 2rpx solid #E5E5E5; }
+.service-kicker { color: #C7000B; font-size: 23rpx; }
+.service-title { margin-top: 10rpx; color: #1F1F1F; font-size: 42rpx; font-weight: 600; }
+.service-desc { margin-top: 14rpx; color: #777777; font-size: 25rpx; line-height: 1.55; }
+.metric-row { display: flex; margin-top: 34rpx; padding-top: 24rpx; border-top: 2rpx solid #E5E5E5; }
+.metric-row view { flex: 1; text-align: center; border-right: 2rpx solid #E5E5E5; }
+.metric-row view:last-child { border-right: none; }
+.metric-row text { display: block; }
+.metric-row text:first-child { color: #777777; font-size: 22rpx; }
+.metric-row text:last-child { margin-top: 8rpx; color: #C7000B; font-size: 31rpx; font-weight: 600; }
+.prediction { display: flex; justify-content: space-between; margin: 26rpx 24rpx 0; padding: 24rpx; border-left: 4rpx solid #2F6B4F; background: #F6F9F7; color: #2F6B4F; font-size: 25rpx; }
+.prediction text:last-child { font-weight: 600; }
+.form-panel { margin: 26rpx 24rpx 0; padding: 0 24rpx; border: 2rpx solid #E5E5E5; border-radius: 10rpx; background: #FCFCFC; }
+.form-row { display: flex; align-items: center; min-height: 120rpx; border-bottom: 2rpx solid #E5E5E5; }
+.form-row:last-child { border-bottom: none; }
+.form-row.purpose { align-items: flex-start; padding: 28rpx 0; }
+.label { width: 180rpx; flex-shrink: 0; color: #1F1F1F; font-size: 28rpx; font-weight: 600; }
+.control { position: relative; display: flex; align-items: center; flex: 1; min-width: 0; }
+.control input { width: 100%; padding-right: 60rpx; font-size: 27rpx; }
+.control.amount > text { position: absolute; right: 4rpx; color: #333333; font-size: 26rpx; }
+.control.select { justify-content: space-between; color: #333333; font-size: 27rpx; }
+.control.select image { width: 28rpx; height: 28rpx; }
+.placeholder { color: #999999; }
+.form-row textarea { flex: 1; height: 80rpx; color: #333333; font-size: 27rpx; }
+.primary { height: 88rpx; line-height: 88rpx; margin: 38rpx 24rpx 0; border-radius: 8rpx; color: #FFFFFF; background: #C7000B; font-size: 30rpx; }
+.note { margin: 28rpx 36rpx 0; text-align: center; color: #999999; font-size: 22rpx; line-height: 1.55; }

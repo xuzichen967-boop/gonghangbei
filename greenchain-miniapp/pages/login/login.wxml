@@ -1,0 +1,49 @@
+<view class="login-page">
+  <view class="brand-lockup">
+    <view class="bank-name">中国工商银行</view>
+    <view class="brand-divider"></view>
+    <view class="product-name">绿链融通</view>
+  </view>
+
+  <view class="intro-block">
+    <view class="intro-kicker">绿色供应链金融服务</view>
+    <view class="intro-title">欢迎登录</view>
+    <view class="intro-desc">面向地理标志生鲜水果产业的融资与风险协同平台</view>
+  </view>
+
+  <view class="login-form">
+    <view class="login-field">
+      <text class="login-label">用户名</text>
+      <input placeholder="请输入用户名" value="{{username}}" bindinput="onUsernameInput" />
+    </view>
+    <view class="login-field">
+      <text class="login-label">登录密码</text>
+      <input placeholder="请输入登录密码" password value="{{password}}" bindinput="onPasswordInput" />
+    </view>
+    <button class="login-action" bindtap="doLogin" loading="{{submitting}}" disabled="{{submitting}}">
+      {{submitting ? '正在登录' : '登录'}}
+    </button>
+  </view>
+
+  <view class="demo-section">
+    <view class="demo-title">演示身份快捷登录</view>
+    <view class="demo-account" bindtap="quickFill" data-role="farmer">
+      <view><text class="account-role">农户端</text><text class="account-id">farmer01</text></view>
+      <image class="chevron-icon" src="/assets/icons/chevron-right.svg" mode="aspectFit" />
+    </view>
+    <view class="demo-account" bindtap="quickFill" data-role="bank">
+      <view><text class="account-role">银行端</text><text class="account-id">bank01</text></view>
+      <image class="chevron-icon" src="/assets/icons/chevron-right.svg" mode="aspectFit" />
+    </view>
+    <view class="demo-account" bindtap="quickFill" data-role="alliance">
+      <view><text class="account-role">联盟端</text><text class="account-id">alliance01</text></view>
+      <image class="chevron-icon" src="/assets/icons/chevron-right.svg" mode="aspectFit" />
+    </view>
+    <view class="demo-password">演示账户统一密码：123456</view>
+  </view>
+
+  <view class="security-note">
+    <image src="/assets/icons/shield-lock.svg" mode="aspectFit" />
+    <text>请妥善保管登录信息，谨防信息泄露</text>
+  </view>
+</view>

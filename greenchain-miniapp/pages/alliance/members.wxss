@@ -1,0 +1,41 @@
+.alliance-page { padding: 40rpx 32rpx 56rpx; background: #FFFFFF; }
+.page-heading { padding-bottom: 28rpx; border-bottom: 4rpx solid #C7000B; }
+.heading-kicker { color: #C7000B; font-size: 23rpx; }
+.heading-title { margin-top: 8rpx; color: #1F1F1F; font-size: 42rpx; font-weight: 600; }
+.loading { padding: 70rpx 0; text-align: center; color: #999999; font-size: 25rpx; }
+.alliance-summary { padding: 34rpx 0; border-bottom: 2rpx solid #DEDEDE; }
+.summary-head { display: flex; align-items: flex-start; justify-content: space-between; }
+.alliance-name { color: #1F1F1F; font-size: 32rpx; font-weight: 600; }
+.alliance-region { margin-top: 8rpx; color: #888888; font-size: 23rpx; }
+.alliance-status { padding: 7rpx 13rpx; border-radius: 4rpx; color: #2F6B4F; background: #EEF6F1; font-size: 22rpx; }
+.alliance-status.frozen { color: #A80712; background: #FFF0F0; }
+.summary-definition { margin-top: 24rpx; padding: 8rpx 22rpx; background: #F8F8F8; }
+.summary-definition view { display: flex; justify-content: space-between; padding: 14rpx 0; border-bottom: 2rpx solid #E7E7E7; font-size: 25rpx; }
+.summary-definition view:last-child { border-bottom: 0; }
+.summary-definition text:first-child { color: #777777; }
+.summary-definition text:last-child { color: #1F1F1F; font-weight: 600; }
+.section { padding: 34rpx 0; border-bottom: 2rpx solid #DEDEDE; }
+.section-heading { display: flex; align-items: center; justify-content: space-between; padding-left: 16rpx; border-left: 6rpx solid #C7000B; }
+.section-title { color: #1F1F1F; font-size: 31rpx; font-weight: 600; }
+.section-meta { color: #888888; font-size: 23rpx; }
+.section-desc { margin: 16rpx 0 20rpx; color: #777777; font-size: 24rpx; line-height: 1.55; }
+.member-row { display: flex; align-items: center; justify-content: space-between; padding: 21rpx 0; border-bottom: 2rpx solid #EEEEEE; }
+.member-row:last-child { border-bottom: 0; }
+.member-name { color: #333333; font-size: 27rpx; font-weight: 600; }
+.member-time { margin-top: 6rpx; color: #999999; font-size: 21rpx; }
+.member-status { color: #2F6B4F; font-size: 23rpx; }
+.member-status.blacklisted { color: #A80712; }
+.violation-form { padding: 0 22rpx; border: 2rpx solid #E2E2E2; border-radius: 8rpx; background: #FAFAFA; }
+.form-row { display: flex; align-items: center; min-height: 102rpx; border-bottom: 2rpx solid #E5E5E5; }
+.form-row:last-child { border-bottom: 0; }
+.form-row > text { width: 160rpx; flex-shrink: 0; color: #333333; font-size: 26rpx; font-weight: 600; }
+.form-row input,.form-row textarea,.picker-value { flex: 1; font-size: 26rpx; color: #1F1F1F; }
+.form-row-textarea { align-items: flex-start; padding: 22rpx 0; }
+.form-row-textarea > text { padding-top: 6rpx; }
+.form-row textarea { height: 100rpx; }
+.placeholder { color: #999999; }
+.report-action { height: 84rpx; line-height: 84rpx; margin-top: 24rpx; border-radius: 8rpx; color: #FFFFFF; background: #C7000B; font-size: 28rpx; }
+.risk-row { padding: 20rpx 0; border-bottom: 2rpx solid #EEEEEE; }
+.risk-row:last-child { border-bottom: 0; }
+.risk-message { color: #333333; font-size: 26rpx; line-height: 1.5; }
+.risk-meta { display: flex; gap: 24rpx; margin-top: 7rpx; color: #999999; font-size: 21rpx; }

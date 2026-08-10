@@ -1,0 +1,145 @@
+.loan-page {
+  padding: 40rpx 32rpx 56rpx;
+  background: #FFFFFF;
+}
+
+.page-heading {
+  padding-bottom: 28rpx;
+  border-bottom: 4rpx solid #C7000B;
+}
+
+.heading-kicker {
+  color: #C7000B;
+  font-size: 24rpx;
+}
+
+.heading-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-top: 10rpx;
+}
+
+.heading-title {
+  color: #1F1F1F;
+  font-size: 44rpx;
+  font-weight: 600;
+}
+
+.heading-count {
+  color: #777777;
+  font-size: 24rpx;
+}
+
+.loading {
+  padding: 80rpx 0;
+  text-align: center;
+  color: #999999;
+  font-size: 26rpx;
+}
+
+.empty-state {
+  padding: 120rpx 20rpx 0;
+  text-align: center;
+}
+
+.empty-title {
+  color: #333333;
+  font-size: 34rpx;
+  font-weight: 600;
+}
+
+.empty-desc {
+  margin-top: 14rpx;
+  color: #888888;
+  font-size: 25rpx;
+}
+
+.empty-action {
+  width: 320rpx;
+  height: 80rpx;
+  line-height: 80rpx;
+  margin-top: 36rpx;
+  border-radius: 8rpx;
+  color: #FFFFFF;
+  background: #C7000B;
+  font-size: 29rpx;
+}
+
+.loan-list {
+  margin-top: 12rpx;
+}
+
+.loan-row {
+  padding: 32rpx 0;
+  border-bottom: 2rpx solid #DEDEDE;
+}
+
+.loan-row-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.loan-amount {
+  color: #1F1F1F;
+  font-size: 38rpx;
+  font-weight: 600;
+}
+
+.loan-product {
+  margin-bottom: 8rpx;
+  color: #777777;
+  font-size: 23rpx;
+}
+
+.loan-id {
+  margin-top: 8rpx;
+  color: #999999;
+  font-size: 22rpx;
+}
+
+.loan-status {
+  padding: 7rpx 14rpx;
+  border-radius: 4rpx;
+  font-size: 23rpx;
+}
+
+.status-PENDING { color: #8A5A00; background: #FFF7E6; }
+.status-APPROVED { color: #2F6B4F; background: #EEF6F1; }
+.status-REJECTED { color: #A80712; background: #FFF0F0; }
+.status-DISBURSED { color: #2B579A; background: #EFF5FC; }
+
+.loan-definition {
+  margin-top: 24rpx;
+  padding: 8rpx 22rpx;
+  background: #F8F8F8;
+}
+
+.definition-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 30rpx;
+  padding: 15rpx 0;
+  color: #555555;
+  font-size: 25rpx;
+  border-bottom: 2rpx solid #E9E9E9;
+}
+
+.definition-row:last-child {
+  border-bottom: none;
+}
+
+.definition-row text:first-child {
+  flex-shrink: 0;
+  color: #888888;
+}
+
+.definition-row text:last-child {
+  text-align: right;
+  color: #333333;
+}
+
+.definition-row.rejected text:last-child {
+  color: #A80712;
+}

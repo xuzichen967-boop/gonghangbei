@@ -1,0 +1,16 @@
+app.js
+app.json
+app.wxss
+project.config.json
+config/
+mocks/
+pages/
+services/
+tests/
+utils/
+FRONTEND_ACCEPTANCE.md
+FRONTEND_WORKFLOW.md
+README.md
+design-qa.md
+design/*.png
+design/apply-preview.html
